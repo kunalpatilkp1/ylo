@@ -1,19 +1,22 @@
-# YLO Website Redesign (Frontend Prototype)
+# YLO Website (Static)
 
-A modern, responsive marketing site for YLO focused on:
+This project is a static, responsive YLO marketing website.
 
-- Clear value proposition and conversion-first hero.
-- Concrete feature and pricing sections.
-- Improved UX with a single signup flow.
-- SEO basics (title, description, Open Graph, JSON-LD).
-- Technical discoverability (`robots.txt` + `sitemap.xml`).
+## Pages
+
+- `/` Home
+- `/about/` About
+- `/privacy/` Privacy Policy
+- `/terms/` Terms & Conditions
 
 ## Run locally
-
-Because this is a static site, open `index.html` directly or serve the directory:
 
 ```bash
 python3 -m http.server 8080
 ```
 
-Then open `http://localhost:8080`.
+Open `http://localhost:8080`.
+
+## Deploy on Vercel
+
+No custom Vercel config is required. This project uses folder-based routes for maximum compatibility.

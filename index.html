@@ -3,48 +3,53 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>YLO — Your Local Business, Online</title>
+    <title>YLO | Hyperlocal Commerce Platform for Modern Local Businesses</title>
     <meta
       name="description"
-      content="YLO helps local businesses launch online stores, accept secure payments, manage deliveries, and grow with real-time analytics."
+      content="YLO helps local businesses launch online stores, accept secure payments, manage delivery operations, and grow with real-time analytics."
     />
-    <meta name="theme-color" content="#111827" />
-    <meta property="og:title" content="YLO — Your Local Business, Online" />
+    <meta property="og:title" content="YLO | Hyperlocal Commerce Platform" />
     <meta
       property="og:description"
-      content="Bring your local store online in minutes. Orders, payments, delivery and analytics in one platform."
+      content="Bring your local business online with a branded storefront, delivery orchestration, and growth analytics."
     />
     <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0b1220" />
     <link rel="stylesheet" href="styles.css" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Organization",
+        "@type": "SoftwareApplication",
         "name": "YLO",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
         "url": "https://ylo.co.in",
-        "description": "Hyperlocal commerce platform for vendors, contractors, delivery partners, and customers.",
-        "sameAs": []
+        "description": "All-in-one hyperlocal commerce platform for vendors and service providers.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR"
+        }
       }
     </script>
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to main content</a>
+    <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="site-header">
       <div class="container nav-wrap">
-        <a class="logo" href="#" aria-label="YLO Home">YLO</a>
-        <nav aria-label="Primary navigation">
-          <ul class="nav-list">
-            <li><a href="#features">Features</a></li>
-            <li><a href="#how">How it works</a></li>
-            <li><a href="#pricing">Pricing</a></li>
-            <li><a href="#testimonials">Stories</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
+        <a class="logo" href="/">YLO</a>
+        <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav id="nav" class="nav" aria-label="Primary">
+          <a href="#features">Features</a>
+          <a href="#industries">Industries</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+          <a href="/about">About</a>
         </nav>
         <div class="actions">
-          <button id="themeToggle" class="btn btn-ghost" aria-label="Toggle dark mode">🌙</button>
-          <a href="#signup" class="btn btn-primary">Get Started</a>
+          <button id="themeToggle" class="btn ghost" aria-label="Toggle theme">🌙</button>
+          <a href="#demo" class="btn primary">Book Demo</a>
         </div>
       </div>
     </header>
@@ -53,87 +58,73 @@
       <section class="hero">
         <div class="container hero-grid">
           <div>
-            <p class="eyebrow">Hyperlocal commerce platform</p>
-            <h1>Your Local Business, Online — in Minutes</h1>
+            <p class="eyebrow">For local stores, services, and delivery teams</p>
+            <h1>Scale your local business like a digital-first brand.</h1>
             <p class="lead">
-              Launch a branded storefront, accept secure payments, manage deliveries, and track growth from one
-              powerful dashboard.
+              Launch your storefront, automate orders, track delivery live, run targeted campaigns, and see every growth
+              metric from one powerful dashboard.
             </p>
-            <div class="hero-cta">
-              <a href="#signup" class="btn btn-primary">Start Free Trial</a>
-              <a href="#features" class="btn btn-secondary">See Platform</a>
+            <div class="hero-actions">
+              <a class="btn primary" href="#signup">Start Free</a>
+              <a class="btn secondary" href="#platform">Explore Platform</a>
             </div>
-            <ul class="trust-list" aria-label="Trust indicators">
-              <li>✅ No setup fee</li>
-              <li>✅ 99.9% uptime target</li>
-              <li>✅ Email & chat support</li>
+            <ul class="kpis">
+              <li><strong>4x</strong><span>Faster onboarding</span></li>
+              <li><strong>30%</strong><span>Higher repeat rate</span></li>
+              <li><strong>99.9%</strong><span>Platform uptime goal</span></li>
             </ul>
           </div>
-          <aside class="card metrics" aria-label="Live metrics preview">
-            <h2>Today’s snapshot</h2>
-            <div class="metric-row">
-              <span>Orders</span>
-              <strong>248</strong>
-            </div>
-            <div class="metric-row">
-              <span>Revenue</span>
-              <strong>₹2,14,380</strong>
-            </div>
-            <div class="metric-row">
-              <span>On-time delivery</span>
-              <strong>96%</strong>
-            </div>
-            <div class="metric-row">
-              <span>Returning customers</span>
-              <strong>38%</strong>
-            </div>
+          <aside class="panel">
+            <h2>Live business snapshot</h2>
+            <div class="metric"><span>Orders today</span><strong>382</strong></div>
+            <div class="metric"><span>Revenue</span><strong>₹3,74,920</strong></div>
+            <div class="metric"><span>Fulfilment SLA</span><strong>95.8%</strong></div>
+            <div class="metric"><span>Top channel</span><strong>Direct app</strong></div>
+            <p class="small">Updated every 5 minutes</p>
           </aside>
         </div>
       </section>
 
-      <section id="features" class="section">
+      <section id="platform" class="section">
         <div class="container">
-          <h2>Everything you need to grow</h2>
-          <p class="section-intro">Designed for vendors, service providers, and delivery teams.</p>
-          <div class="grid four">
+          <h2>Complete platform. No patchwork tools.</h2>
+          <p class="intro">YLO unifies storefront, operations, payments, logistics, and marketing automation.</p>
+          <div id="features" class="cards four">
             <article class="card">
-              <h3>Online Storefront</h3>
-              <p>Create product or service catalogs with categories, availability, and custom branding.</p>
+              <h3>Storefront Builder</h3>
+              <p>Create branded catalogs with product/service variants, slots, and zone-based availability.</p>
             </article>
             <article class="card">
-              <h3>Secure Payments</h3>
-              <p>Accept UPI, cards, wallets, and COD with transparent order-level transaction reporting.</p>
+              <h3>Order Control Tower</h3>
+              <p>Manage incoming orders, prep queues, cancellations, refunds, and dispatch in one place.</p>
             </article>
             <article class="card">
-              <h3>Delivery Control</h3>
-              <p>Assign deliveries by zone, track status live, and keep customers updated automatically.</p>
+              <h3>Delivery Orchestration</h3>
+              <p>Assign riders by location and capacity, and keep customers informed with live status updates.</p>
             </article>
             <article class="card">
-              <h3>Business Analytics</h3>
-              <p>See top products, repeat customers, cancellation trends, and growth opportunities.</p>
+              <h3>Growth Analytics</h3>
+              <p>Track retention, AOV, top SKUs, churn signals, and campaign ROI with actionable dashboards.</p>
             </article>
           </div>
         </div>
       </section>
 
-      <section id="how" class="section alt">
+      <section id="industries" class="section alt">
         <div class="container">
-          <h2>Simple 3-step onboarding</h2>
-          <div class="grid three">
-            <article class="step card">
-              <span class="step-index">1</span>
-              <h3>Create account</h3>
-              <p>Choose your business type, verify phone and email, and set your business profile.</p>
+          <h2>Built for every hyperlocal model</h2>
+          <div class="cards three">
+            <article class="card">
+              <h3>Retail & Grocery</h3>
+              <p>Catalog + inventory + scheduled delivery to increase basket size and repeat orders.</p>
             </article>
-            <article class="step card">
-              <span class="step-index">2</span>
-              <h3>Build your catalog</h3>
-              <p>Add products/services, prices, stock, timings, taxes, and delivery zones.</p>
+            <article class="card">
+              <h3>Home Services</h3>
+              <p>Booking slots, job assignment, technician tracking, and post-service feedback workflows.</p>
             </article>
-            <article class="step card">
-              <span class="step-index">3</span>
-              <h3>Go live & scale</h3>
-              <p>Start accepting orders, trigger offers, and optimize using real-time reports.</p>
+            <article class="card">
+              <h3>Pharmacy & Wellness</h3>
+              <p>Prescription-friendly ordering, fast fulfilment, and safe digital payments for trust and speed.</p>
             </article>
           </div>
         </div>
@@ -141,108 +132,110 @@
 
       <section id="pricing" class="section">
         <div class="container">
-          <h2>Simple plans for every stage</h2>
-          <div class="grid three">
-            <article class="card pricing">
+          <h2>Simple pricing that scales with your business</h2>
+          <div class="cards three">
+            <article class="card price-card">
               <h3>Starter</h3>
               <p class="price">₹0<span>/month</span></p>
               <ul>
-                <li>1 storefront</li>
-                <li>Basic catalog tools</li>
+                <li>Single location</li>
+                <li>Catalog + orders</li>
                 <li>Email support</li>
               </ul>
-              <a href="#signup" class="btn btn-secondary">Choose Starter</a>
+              <a class="btn secondary" href="#signup">Start now</a>
             </article>
-            <article class="card pricing featured">
-              <p class="tag">Most popular</p>
+            <article class="card price-card featured">
+              <p class="tag">Recommended</p>
               <h3>Growth</h3>
               <p class="price">₹2,499<span>/month</span></p>
               <ul>
-                <li>5 storefronts</li>
+                <li>Up to 5 locations</li>
+                <li>Delivery + campaigns</li>
                 <li>Advanced analytics</li>
-                <li>Promo campaigns</li>
               </ul>
-              <a href="#signup" class="btn btn-primary">Choose Growth</a>
+              <a class="btn primary" href="#signup">Get Growth</a>
             </article>
-            <article class="card pricing">
+            <article class="card price-card">
               <h3>Enterprise</h3>
               <p class="price">Custom</p>
               <ul>
-                <li>Unlimited scale</li>
-                <li>Dedicated manager</li>
-                <li>Priority integrations</li>
+                <li>Unlimited locations</li>
+                <li>Custom integrations</li>
+                <li>Dedicated success manager</li>
               </ul>
-              <a href="#contact" class="btn btn-secondary">Talk to Sales</a>
+              <a class="btn secondary" href="#demo">Talk to sales</a>
             </article>
           </div>
         </div>
       </section>
 
-      <section id="testimonials" class="section alt">
-        <div class="container">
-          <h2>Trusted by local businesses</h2>
-          <div class="grid two">
-            <blockquote class="card quote">
-              “YLO helped us double repeat orders in 3 months. The delivery tracking and offer campaigns made a huge
-              difference.”
-              <cite>— Urban Fresh Mart, Pune</cite>
-            </blockquote>
-            <blockquote class="card quote">
-              “We moved from phone orders to a full digital workflow. Staff productivity improved and customer complaints
-              dropped.”
-              <cite>— FixRight Services, Bengaluru</cite>
-            </blockquote>
-          </div>
-        </div>
-      </section>
-
-      <section id="signup" class="section">
-        <div class="container signup-wrap">
+      <section id="signup" class="section alt">
+        <div class="container split">
           <div>
-            <h2>Start your free trial</h2>
-            <p>One clean signup flow. No redundant forms. No confusion.</p>
+            <h2>Launch in less than a week</h2>
+            <p class="intro">Single signup flow. One onboarding team. Zero confusion.</p>
+            <ol>
+              <li>Business verification</li>
+              <li>Catalog setup and payment activation</li>
+              <li>Go-live + campaign kickoff</li>
+            </ol>
           </div>
-          <form class="card signup-form" id="signupForm" novalidate>
+          <form class="card form" id="signupForm" novalidate>
             <label for="name">Full name</label>
-            <input id="name" name="name" required autocomplete="name" />
-
+            <input id="name" name="name" required />
+            <label for="email">Work email</label>
+            <input id="email" name="email" type="email" required />
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" required />
             <label for="business">Business type</label>
             <select id="business" name="business" required>
-              <option value="">Select one</option>
-              <option>Vendor</option>
-              <option>Contractor</option>
-              <option>Service Provider</option>
+              <option value="">Choose</option>
+              <option>Retail</option>
+              <option>Service</option>
+              <option>Pharmacy</option>
+              <option>Restaurant</option>
             </select>
-
-            <label for="email">Work email</label>
-            <input id="email" name="email" type="email" required autocomplete="email" />
-
-            <label for="phone">Phone number</label>
-            <input id="phone" name="phone" type="tel" required autocomplete="tel" />
-
-            <button class="btn btn-primary" type="submit">Create Account</button>
+            <button class="btn primary" type="submit">Create my account</button>
             <p id="formStatus" role="status" aria-live="polite"></p>
           </form>
         </div>
       </section>
 
-      <section id="contact" class="section alt">
+      <section id="faq" class="section">
         <div class="container">
-          <h2>Need help planning your rollout?</h2>
-          <p>Reach us at <a href="mailto:sales@ylo.co.in">sales@ylo.co.in</a> and we’ll help map your launch.</p>
+          <h2>Frequently asked questions</h2>
+          <div class="faq">
+            <details>
+              <summary>How fast can we go live?</summary>
+              <p>Most businesses go live in 3–7 days depending on catalog complexity and payment verification.</p>
+            </details>
+            <details>
+              <summary>Do you provide delivery apps too?</summary>
+              <p>Yes. Delivery operations can run through rider dashboards with live status updates.</p>
+            </details>
+            <details>
+              <summary>Can YLO support multiple outlets?</summary>
+              <p>Yes, Growth and Enterprise plans support multi-location operations and consolidated analytics.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="demo" class="section alt cta">
+        <div class="container">
+          <h2>Ready to build the best local commerce experience?</h2>
+          <p>Mail us at <a href="mailto:sales@ylo.co.in">sales@ylo.co.in</a> to get a custom rollout plan.</p>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <div class="container footer-grid">
+      <div class="container footer-wrap">
         <p>© <span id="year"></span> YLO. All rights reserved.</p>
-        <nav aria-label="Footer navigation">
-          <ul class="footer-links">
-            <li><a href="/about">About</a></li>
-            <li><a href="/terms">Terms</a></li>
-            <li><a href="/privacy">Privacy</a></li>
-          </ul>
+        <nav aria-label="Footer">
+          <a href="/about">About</a>
+          <a href="/terms">Terms</a>
+          <a href="/privacy">Privacy</a>
         </nav>
       </div>
     </footer>
